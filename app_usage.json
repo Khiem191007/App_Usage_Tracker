@@ -1,0 +1,24 @@
+{
+    "categories": {
+        "work": 13.132269382476807,
+        "other": 4.777006387710571,
+        "entertainment": 3.8288700580596924,
+        "game": 9.351614475250244
+    },
+    "apps": {
+        "code": {
+            "total": 13.132269382476807,
+            "activities": {
+                "code | main.py - app tracker - Visual Studio Code": 13.132269382476807
+            }
+        },
+        "thorium": {
+            "total": 17.957490921020508,
+            "activities": {
+                "thorium | Photo editing website with Gemini API - Claude - Thorium": 4.777006387710571,
+                "thorium | Nh\u00e0 H\u1ecd T\u00f4 \u2013 Duy7ham | ViruSs Reaction - YouTube - Thorium": 3.8288700580596924,
+                "thorium | Find your stats for your favorite games - Tracker Network - Thorium": 9.351614475250244
+            }
+        }
+    }
+}
